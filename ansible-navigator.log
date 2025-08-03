@@ -1,0 +1,6 @@
+2025-08-03T11:02:02.838442+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' Image inspection failed, image assumed to be corrupted or missing
+2025-08-03T11:02:05.462006+00:00 ERROR 'ansible_navigator.image_manager.puller._log_message' Execution environment pull failed
+2025-08-03T11:03:45.338498+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' Image inspection failed, image assumed to be corrupted or missing
+2025-08-03T11:03:46.915270+00:00 ERROR 'ansible_navigator.image_manager.puller._log_message' Execution environment pull failed
+2025-08-03T11:04:11.911263+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' Image inspection failed, image assumed to be corrupted or missing
+2025-08-03T11:04:13.286463+00:00 ERROR 'ansible_navigator.image_manager.puller._log_message' Execution environment pull failed
